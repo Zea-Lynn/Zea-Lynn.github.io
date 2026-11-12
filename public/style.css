@@ -1,0 +1,329 @@
+* {
+    box-sizing: border-box;
+}
+
+
+html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    font-family: "Noto Sans", sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+
+}
+
+body::before{
+    /*content: "";
+    position: fixed;
+    inset: -100%;
+    z-index: -1;
+    pointer-events:none;
+
+    background-image: url("data:image/svg+xml,\
+    <svg xmlns='http://www.w3.org/2000/svg' width='70' height='25'>\
+        <text x='0' y='22' font-size='16'>WEBSITE</text>\
+    </svg>");
+    background-repeat: repeat;
+
+    transform: rotate(-45deg);
+    animation: scroll 10s linear infinite;*/
+}
+
+img, canvas, video {
+    display: block;
+    max-width: 100%;
+}
+
+button, input, textarea, select {
+    font: inherit;
+}
+
+:root {
+    --background: #101114;
+    --cbl: 40%;
+    --cbc: 0.15;
+    --iconL: 70%;
+    --resume-background:oklch(var(--cbl) var(--cbc) 10deg);
+    --blog-background:oklch(var(--cbl) var(--cbc) 100deg);
+    --ht-15-background:#c2b7ac;
+    --home-background:oklch(var(--cbl) var(--cbc) 50deg);
+    --surface: #1b1d22;
+    --foreground: #eeeeee;
+    --muted: #999da7;
+    --accent: oklch(from var(--muted) var(--iconL) c h);
+
+    --content-width: 900px;
+    --spacing: 16px;
+    --radius: 6px;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+    --s: 21px; /* control the size*/
+    --c1: oklch(from orange 14% c h);
+    --c2: oklch(from black 14% c h);
+  
+    background:
+    conic-gradient(at 25% 25%,#0000 75%,var(--c1) 0) var(--s) var(--s),
+    repeating-conic-gradient(at 25% 25%,var(--c1) 0 25%,var(--c2) 0 50%);
+    background-size: calc(2*var(--s)) calc(2*var(--s));
+
+    color:var(--foreground)
+}
+
+html {
+  
+}
+
+main {
+    width: 100%;
+    margin-inline: auto;
+}
+
+body header{
+    display: flexbox;
+    justify-content: center;
+    align-items: start;
+    margin-bottom:.1em;
+}
+
+body header h1{
+    text-align:center;
+    line-height:1.1;
+    font-size: 5em;
+    margin-top:.1em;
+    margin-bottom:.1em;
+}
+
+
+body header nav{
+    display:flex;
+    font-size:2em;
+    width:min(300px, 100%);
+    justify-content:space-evenly;
+    margin-inline:auto;
+}
+
+body header nav a{
+    color: var(--muted);
+}
+
+body main nav{
+    display: grid;
+    flex:1;
+    min-width:0;
+    width: 100%;
+    grid-template-columns: repeat(auto-fit, 150px);
+    grid-auto-rows: 150px;
+    justify-content:center;
+    justify-items:center;
+    gap:1rem;
+}
+body main nav > :last-child{
+}
+
+body main nav a{
+    grid-column: span 2;
+    width:300px;
+    grid-row: span 2;
+    height:300px;
+
+    color: white;
+    text-decoration:none;
+    border-radius:1em;
+    margin:1em;
+    padding-top:0em;
+    position: relative;
+    display: block;
+    overflow: hidden;
+    z-index:1;
+    font-size:.8em;
+}
+
+
+body main nav a h1{
+    color: var(var);
+    text-align:center;
+    font-size:2.5em;
+    font-weight:bold;
+    padding: 0;
+    margin: .3em;
+    z-index:999;
+}
+
+body main nav a p{
+    font-size:20px;
+    margin:5px;
+    z-index:1;
+}
+
+body main nav a img{
+    position: absolute;
+    inset: 0;
+    overflow:hidden;
+    object-fit: cover;
+    z-index:-1;
+}
+
+body main nav a h4{
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    padding-right: 2em;
+    background: var(--accent);
+    color: white;
+    border-radius: 0.75em 0 0 0;
+    z-index: 2;
+    margin:0;
+}
+
+body main nav a h4.link{
+    background: blue
+}
+
+body main nav a:visited h4.link{
+    background: purple
+}
+
+body main nav a h4.interactive{
+    background: maroon
+}
+
+.cutout{
+    border-bottom-right-radius:0;
+}
+
+.cutout div{
+    width:inherit;
+    height:inherit;
+    background:var(--muted);
+    position: absolute;
+
+    /*https://css-tip.com/inverted-radius/*/
+      --r: .6em; /* radius */
+      --s: .6em; /* size of the inner curve */
+      --x: 3em; /* horizontal offset (no percentange) */
+      --y: 3em;  /* vertical offset (no percentange) */
+      
+      --_m:/calc(2*var(--r)) calc(2*var(--r)) radial-gradient(#000 70%,#0000 72%);
+      --_g:conic-gradient(from 90deg at calc(100% - var(--r)) calc(100% - var(--r)),#0000 25%,#000 0);
+      --_d:(var(--s) + var(--r));
+      mask:
+        calc(100% - var(--_d) - var(--x)) 100% var(--_m),
+        100% calc(100% - var(--_d) - var(--y)) var(--_m),
+        radial-gradient(var(--s) at 100% 100%,#0000 99%,#000 calc(100% + 1px)) 
+         calc(-1*var(--r) - var(--x)) calc(-1*var(--r) - var(--y)),
+        var(--_g) calc(-1*var(--_d) - var(--x)) 0,
+        var(--_g) 0 calc(-1*var(--_d) - var(--y));
+      mask-repeat: no-repeat;
+}
+
+.cutout h4 {
+    background-color:transparent;
+    color:var(--accent);
+    font-size:2.5em;
+    padding:0;
+    padding-right:0.2em;
+}
+
+.half{
+    height:calc(150px - 1rem);
+    grid-column: span 2;
+    grid-row: span 1;
+    margin:0;
+}
+
+.quarter{
+    height:calc(150px - 1rem);
+    width:calc(150px - 1rem);
+    grid-column: span 1;
+    grid-row: span 1;
+    font-size:10px;
+    margin:0;
+}
+
+.resume div{
+    background: var(--resume-background) ;
+}
+
+.resume div img {
+    filter: brightness(60%);
+}
+
+.resume div > img {
+    animation: tilt 3s cubic-bezier(.2, 0, .8, 1) infinite alternate
+}
+
+@keyframes tilt {
+    from {
+        transform: perspective(800px) rotateY(-40deg) rotateX(20deg) translateY(80px);
+    }
+    to {
+        transform: perspective(800px) rotateY(40deg) rotateX(20deg) translateY(80px);
+    }
+}
+
+.resume h4{
+    color: oklch(from var(--resume-background) var(--iconL) c h);
+}
+
+.blog{
+    background: var(--blog-background);
+}
+
+.ht-15 div{
+    background-color: oklch(from var(--ht-15-background) var(--iconL) c h);
+}
+
+.ht-15 div::before {
+    content: "";
+    position: absolute;
+    inset: -100%;
+    z-index: -1;
+
+    background-image: url("data:image/svg+xml,\
+    <svg xmlns='http://www.w3.org/2000/svg' width='70' height='25'>\
+        <text x='0' y='22' font-size='16'>ARKOS</text>\
+    </svg>");
+    background-repeat: repeat;
+
+    transform: rotate(-45deg);
+    /*animation: scroll 10s linear infinite;*/
+}
+
+.ht-15 i{
+    color: oklab(from var(--ht-15-background) var(--iconL) a b);
+}
+
+@keyframes scroll {
+    from { background-position: 0 0; }
+    to   { background-position: 0 300px; }
+}
+
+.cardz {
+    background: oklch(var(--cbl) var(--cbc) 220deg);
+}
+
+.toy {
+    background: oklch(var(--cbl) var(--cbc) 50deg);
+}
+
+
+.home{
+    height:150px;
+}
+.home div{
+    height:inherit;
+    background: var(--home-background);
+}
+.home h4{
+    color: oklch(from var(--home-background) var(--iconL) c h);
+}
