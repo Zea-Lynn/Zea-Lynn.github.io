@@ -17,23 +17,6 @@ body {
 
 }
 
-body::before{
-    /*content: "";
-    position: fixed;
-    inset: -100%;
-    z-index: -1;
-    pointer-events:none;
-
-    background-image: url("data:image/svg+xml,\
-    <svg xmlns='http://www.w3.org/2000/svg' width='70' height='25'>\
-        <text x='0' y='22' font-size='16'>WEBSITE</text>\
-    </svg>");
-    background-repeat: repeat;
-
-    transform: rotate(-45deg);
-    animation: scroll 10s linear infinite;*/
-}
-
 img, canvas, video {
     display: block;
     max-width: 100%;
@@ -50,6 +33,7 @@ button, input, textarea, select {
     --iconL: 70%;
     --resume-background:oklch(var(--cbl) var(--cbc) 10deg);
     --blog_dark:oklab(from gold var(--cbl) a b);
+    --about_dark:oklab(from cyan var(--cbl) a b);
     --ht-15-background:#c2b7ac;
     --home-background:oklch(var(--cbl) var(--cbc) 50deg);
     --surface: #1b1d22;
@@ -116,6 +100,8 @@ body main nav{
     flex:1;
     min-width:0;
     width: 100%;
+    max-width:1500px;
+    margin-inline: auto;
     grid-template-columns: repeat(auto-fit, 5em);
     grid-auto-rows: 5em;
     place-items:center;
@@ -175,24 +161,6 @@ body main nav a h4{
     border-radius: 0.75em 0 0 0;
     z-index: 2;
     margin:0;
-}
-
-article a{
-    color: oklab(from blue .8 a b);
-}
-
-article a:visited {
-    color: oklab(from purple .8 a b)
-}
-
-article a::after{
-    font-size:.7em;
-    line-height:1;
-    vertical-align:-.1em;
-    font-family: "Font Awesome 6 Free";
-    content: "\f08e";
-    font-weight:900;
-    margin-left: 0.2em;
 }
 
 .cutout{
@@ -311,6 +279,10 @@ article a::after{
     background: radial-gradient(color-mix(black 30%, var(--blog_dark)) -100%, var(--blog_dark));
 }
 
+.about{
+    background: radial-gradient(color-mix(black 30%, var(--about_dark)) -100%, var(--about_dark));
+}
+
 .ht-15 div{
     background-color: oklch(from var(--ht-15-background) var(--iconL) c h);
 }
@@ -380,6 +352,23 @@ img.dance{
     font-family:'Times New Roman', Times, serif
 }
 
+.about article{
+    position:relative;
+    isolation:isolate;
+    border:0px solid lightgray;
+    border-top:none;
+    border-bottom:none;
+    border-radius:1em;
+    background:var(--about_dark);
+        
+    backdrop-filter:blur(7px);
+
+    max-width: min(100%, 72ch);
+    padding:2ch;
+    margin: 0 auto;
+    font-family:'Times New Roman', Times, serif
+}
+
 .post article h1{
     text-align:center
 }
@@ -390,12 +379,30 @@ img.dance{
     font-size:1.5em;
 }
 
+.post article h3, h4, h5, h6{
+    margin-top: 0;
+    margin-bottom: 0;
+    font-size:1em;
+}
+
 .post article h2 + p{
+    margin-top:0;
+}
+
+.post article h3 + p{
+    margin-top:0;
+}
+
+.post article h4 + p{
     margin-top:0;
 }
 
 .post article p:has(+ p){
     margin-block-end: 0;
+}
+
+.post article ol, ul{
+    margin-top:0;
 }
 
 .post article p + p{
@@ -404,3 +411,45 @@ img.dance{
     margin-top:0;
 }
 
+.post article  h2 + dl {
+    margin-top: 0;
+}
+
+.post article  h3 + dl {
+    margin-top: 0;
+}
+
+.post dd{
+    margin-left: 2em;
+}
+
+.post dd ul {
+    padding-left: 1em;
+}
+
+.post a{
+    color: oklab(from blue .8 a b);
+}
+
+.post a:visited {
+    color: oklab(from purple .8 a b)
+}
+
+.post a::after{
+    font-size:.7em;
+    line-height:1;
+    vertical-align:-.1em;
+    font-family: "Font Awesome 6 Free";
+    content: "\f08e";
+    font-weight:900;
+    margin-left: 0.2em;
+}
+
+.post a[href^="#"]{
+    color: oklch(from var(--blog_dark) 100% c 180deg);
+    text-decoration:none;
+}
+
+.post a[href^="#"]::after{
+    content: "";
+}

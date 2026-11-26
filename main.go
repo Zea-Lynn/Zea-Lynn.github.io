@@ -191,6 +191,7 @@ func devServer(dir string) http.Handler {
 }
 
 func create_page_preview_image_with_browser(path string, width int64, height int64) error {
+	return nil
 	server := httptest.NewServer(devServer("public"))
 	defer server.Close()
 	fmt.Println(server.URL)
@@ -238,11 +239,13 @@ func create_page_preview_image_with_browser(path string, width int64, height int
 		html, body, main {
 			background: transparent !important;
 			background-color: transparent !important;
-			height:650px;
-			overflow:hidden;
+			height:650px !important;
+			overflow:hidden !important;
 		}
 		body main article{
 			border-radius:0em !important;
+			height:650px !important;
+			overflow:hidden !important;
 		}
 		*, *::before, *::after {
 			animation: none !important;
@@ -362,7 +365,7 @@ func build() error {
 		Header: about_post.Header,
 		Links:  nil,
 		Main:   template.HTML(about_buf.String()),
-		Class:  "post",
+		Class:  "about",
 	}
 
 	about_path := filepath.Join("public", "about.html")
@@ -523,12 +526,12 @@ const main_body = `
 	    <a href="https://github.com/Zea-Lynn" class="github quarter icon">
 		<i class="fa-brands fa-github"></i>
 	    </a>
-	    <a href="https://instagram.com" class="insta quarter icon">
+	    <!-- <a href="https://instagram.com" class="insta quarter icon">
 		<i class="fa-brands fa-instagram"></i>
-	    </a>
-	    <a href="https://twitter.com" class="twitter quarter icon">
+	    </a> -->
+	    <!-- <a href="https://twitter.com" class="twitter quarter icon">
 		<i class="fa-brands fa-x-twitter"></i>
-	    </a>
+	    </a> -->
 	</div>
 
     <a href="https://arkosengineering.com/" class="cutout half ht-15">
@@ -538,7 +541,7 @@ const main_body = `
 	<h4><i class="fa-solid fa-up-right-from-square"></i></h4>
     </a>
 
-    <a href="/about" class="about blog vsplit">
+    <a href="/about" class="about vsplit">
 	<h1>About</h1>
 	<img class="dance" src="about.html.png"/>
     </a>
@@ -550,18 +553,18 @@ const main_body = `
 	<img class="dance" src="posts.png"/>
     </a>
 
-    <a href="/cardz" class="cardz">
+    <!-- <a href="/cardz" class="cardz">
 	<h1>Cardz</h1>
 	<p>
 	A project created in the goal of trying to learn japanese. 
 	</p>
-    </a>
+    </a> -->
 
-    <a href="/cardz" class="toy">
+    <!-- <a href="/cardz" class="toy">
 	<h1>Libraries<br/>&<br/>Toy Projects</h1>
 	<p>
 	</p>
-    </a>
+    </a> -->
 
     <a href="/resume.pdf" class="cutout resume">
 	<div>
