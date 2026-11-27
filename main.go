@@ -191,7 +191,6 @@ func devServer(dir string) http.Handler {
 }
 
 func create_page_preview_image_with_browser(path string, width int64, height int64) error {
-	return nil
 	server := httptest.NewServer(devServer("public"))
 	defer server.Close()
 	fmt.Println(server.URL)
