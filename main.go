@@ -197,7 +197,7 @@ func create_page_preview_image_with_browser(path string, width int64, height int
 
 	allocCtx, cancel := chromedp.NewExecAllocator(
 		context.Background(),
-		chromedp.ExecPath("/usr/bin/brave-origin-nightly"),
+/* 		chromedp.ExecPath("/usr/bin/brave-origin-nightly"), */
 	)
 
 	defer cancel()
