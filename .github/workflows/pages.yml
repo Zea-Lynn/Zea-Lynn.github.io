@@ -36,6 +36,7 @@ jobs:
           ls -la
           ls -la public
           test -f public/index.html
+
   deploy:
     needs: build
     runs-on: ubuntu-latest
@@ -43,3 +44,6 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
   
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
