@@ -209,7 +209,7 @@ func create_page_preview_image_with_browser(path string, width int64, height int
 
 	ctx, cancel := chromedp.NewContext(allocCtx)
 	defer cancel()
-	ctx, timeout := context.WithTimeout(ctx, 15*time.Second)
+	ctx, timeout := context.WithTimeout(ctx, 120*time.Second)
 	defer timeout()
 
 	fileURL, err := url.JoinPath(server.URL, strings.TrimPrefix(path, "public/"))
