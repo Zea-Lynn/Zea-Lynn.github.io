@@ -195,16 +195,22 @@ func create_page_preview_image_with_browser(path string, width int64, height int
 	defer server.Close()
 	fmt.Println(server.URL)
 
-	allocCtx, cancel := chromedp.NewExecAllocator(
-		context.Background(),
-/* 		chromedp.ExecPath("/usr/bin/brave-origin-nightly"), */
+	opts := append(
+		chromedp.DefaultExecAllocatorOptions[:], 
+		chromedp.Flag("no-sandbox", true), 
 	)
 
+	allocCtx, cancel := chromedp.NewExecAllocator(
+		context.Background(),
+		opts...
+/* 		chromedp.ExecPath("/usr/bin/brave-origin-nightly"), */
+	)
 	defer cancel()
 
 	ctx, cancel := chromedp.NewContext(allocCtx)
-	    ctx, timeout := context.WithTimeout(ctx, 15*time.Second)
-	    defer timeout()
+	defer cancel()
+	ctx, timeout := context.WithTimeout(ctx, 15*time.Second)
+	defer timeout()
 
 	fileURL, err := url.JoinPath(server.URL, strings.TrimPrefix(path, "public/"))
 	println("blargle"+fileURL)
