@@ -43,7 +43,7 @@ Upper Push
 : [Over Head Press](#ohp), [Benchpress](#benchpress), [Pushup](#pushuo), [Pike Pushup](#pike-pushup), [Handstand Pushup](#handstand-pushup), [Dip](#dip), [Bench Dip](#bench-dip).
 
 Upper Pull
-: [Bent Over Barbell Row](#bobr), [Curl](#curl), [Shrugs](#shurgs) [Inverted Row](#inverted-row), [Pullup](#pullup).
+: [Pullup](#pullup), [Inverted Row](#inverted-row), [Sandbag Row](#sr), [Bent Over Barbell Row](#bobr), [Curl](#curl), [Shrugs](#shrugs).
 
 Legs Posterior Focus
 : [Dead Lift](#dead-lift), [Bulgarian Split Squat Leaning Forward](#bss).
@@ -61,8 +61,7 @@ Alternatives
 :
 Progression
 :
-Opinion
-: -->
+ -->
 
 ### Dead Lift
 Movement Type
@@ -85,8 +84,7 @@ Alternatives
 Progression
 : Add more weight.
 
-Opinion
-: This is a workhorse movement and almost is a full body workout. This is necessary to master before doing any [cleans](#clean). This should come first in program cycle. It is important that you learn how to brace the core before going heavy and going heavy with this workout requires that you keep a solid stretching regiment as it will make your back supper stiff.
+ This is a workhorse movement and almost is a full body workout. This is necessary to master before doing any [cleans](#clean). This should come first in program cycle. It is important that you learn how to brace the core before going heavy and going heavy with this workout requires that you keep a solid stretching regiment as it will make your back supper stiff.
 
 ### Barbel/Dumbbell Overhead Press {#ohp}
 Movement Type
@@ -107,8 +105,7 @@ Alternatives
 Progression
 : Add more weight
 
-Opinion
-: Primary upper body workhorse movement and is a full body workout if you have to clean up the weight. Make sure to not grip the barbell wide as to avoid flaring out your elbows and injuring your shoulders like I have. Starting behind the head and moving the bar forward into a cheat press as things get more difficult leads to massive gains. Also "cheating" the bar up with a push press will also give massive gains. I personally think that this should be in place of any bench press as full pec/shoulder strength is used far more than focused pec strength.
+ Primary upper body workhorse movement and is a full body workout if you have to clean up the weight. Make sure to not grip the barbell wide as to avoid flaring out your elbows and injuring your shoulders like I have. Starting behind the head and moving the bar forward into a cheat press as things get more difficult leads to massive gains. Also "cheating" the bar up with a push press will also give massive gains. I personally think that this should be in place of any bench press as full pec/shoulder strength is used far more than focused pec strength.
 
 ### Bench Press
 Movement Type
@@ -129,8 +126,7 @@ Alternatives
 Progression
 : Add more weight
 
-Opinion
-: These kinda suck unless you want to look like Arnold or like the exercise. These require that you do pec stretches if you want to keep your shoulders moving well. Personally I never do them as I have plenty of other exercises to develop the pecs while also holding onto some shoulder mobility.
+ These kinda suck unless you want to look like Arnold or like the exercise. These require that you do pec stretches if you want to keep your shoulders moving well. Personally I never do them as I have plenty of other exercises to develop the pecs while also holding onto some shoulder mobility.
 
 ### Clean
 Movement Type
@@ -151,8 +147,7 @@ Alternatives
 Progression
 : Practice with technique, Increase reps before weight.
 
-Opinion
-: For me this is a necessary one to practice as I don't have a rack and this is what allows me to do front squats and shoulder presses. I think the explosive controlled launching of a heavy barbell or dumbbell makes this an excellent exercise for general athleticism and strength.
+ For me this is a necessary one to practice as I don't have a rack and this is what allows me to do front squats and shoulder presses. I think the explosive controlled launching of a heavy barbell or dumbbell makes this an excellent exercise for general athleticism and strength.
 
 ### Bent Over Row {#bobr}
 Movement Type
@@ -165,13 +160,12 @@ Equipment
 : Barbell or Dumbbells or Sandbag
 
 Alternatives
-: [Inverted Row](#inverted-row)
+: [Inverted Row](#inverted-row), [Pullup](#pullup)
 
 Progression
 : Increase Weight
 
-Opinion
-: Fantastic exercise for back development. Progressive overload makes this an easy way to gain the muscle needed for pullups. Supper set this with shrugs for some extra fun. This one is one I would only do with a barbell, its kinda lame with dumbbells unless its all you have.
+ Fantastic exercise for back development. Progressive overload makes this an easy way to gain the muscle needed for pullups. Supper set this with shrugs for some extra fun. This one is one I would only do with a barbell, its kinda lame with dumbbells unless its all you have.
 
 ### Back Squat
 Movement Type
@@ -192,8 +186,7 @@ Alternatives
 Progression
 : Increase Weight
 
-Opinion
-: I cant do these to their fullest because I don't have a rack. These are the main thing you would buy a squat rack for and are very worth it. Keep the bar high on the back. After doing these for a while it feels like you can jump to the moon. You can do these without a rack but it requires some funky business getting that bar onto your back, that's probably an exercise in itself as it requires very strong Obs.
+ I cant do these to their fullest because I don't have a rack. These are the main thing you would buy a squat rack for and are very worth it. Keep the bar high on the back. After doing these for a while it feels like you can jump to the moon. You can do these without a rack but it requires some funky business getting that bar onto your back, that's probably an exercise in itself as it requires very strong Obs.
 
 ### Front Squat
 Movement Type
@@ -211,8 +204,7 @@ Variations
 Progression
 : Make sure you can stabilize it, Increase Weight
 
-Opinion
-: I end up doing these more than back squats because you can clean the weight up easier than getting a bar on your back. These keep you honest, if you lean forward the bar will fall of your shoulders. Being good at these makes you very good at [back squats](#back-squat), and is a good calibration to make sure you are squatting well.
+ I end up doing these more than back squats because you can clean the weight up easier than getting a bar on your back. These keep you honest, if you lean forward the bar will fall of your shoulders. Being good at these makes you very good at [back squats](#back-squat), and is a good calibration to make sure you are squatting well.
 
 ### Bulgarian Split Squat {#bss}
 Movement Type
@@ -233,8 +225,7 @@ Alternatives
 Progression
 : Increase Weight
 
-Opinion
-: These suck, which is how you know its good. Makes it so you have a good range of motion and stabilizes the hips and core and knees. 
+ These suck, which is how you know its good. Makes it so you have a good range of motion and stabilizes the hips and core and knees. 
 
 ### Getups
 Movement Type
@@ -252,8 +243,7 @@ Variations
 Progression
 : Practice technique then increase weight
 
-Opinion
-: If you do from lying down to 90/90 to standing it is one of the best exercises for being a capable and strong as frick person. Requires high mobility and you will get that in the pursuit of mastering this exercise. If you can do this with a 200lb sandbag you should be a firefighter or wrestler.
+ If you do from lying down to 90/90 to standing it is one of the best exercises for being a capable and strong as frick person. Requires high mobility and you will get that in the pursuit of mastering this exercise. If you can do this with a 200lb sandbag you should be a firefighter or wrestler.
 
 ### Curl
 Movement Type
@@ -274,8 +264,7 @@ Alternatives
 Progression
 : Increase Weight, Cheat.
 
-Opinion
-: Curls are a good exercise to finish off your arms on a pull day, I don't think they make a very good main exercise and there are many alternatives that are better at full body development. Always cheat curls, always go a little heavier than you can do strict, but make sure to combine these with stretches and bar hands and isometrics so you don't pop a bicep.
+ Curls are a good exercise to finish off your arms on a pull day, I don't think they make a very good main exercise and there are many alternatives that are better at full body development. Always cheat curls, always go a little heavier than you can do strict, but make sure to combine these with stretches and bar hands and isometrics so you don't pop a bicep.
 
 ### Shrugs
 Movement Type
@@ -296,8 +285,7 @@ Alternatives
 Progression
 : Increase Weight
 
-Opinion
-: Makes you look big. Can maximize the number of groceries you can bring in from the car.
+ Makes you look big. Can maximize the number of groceries you can bring in from the car.
 
 ### Jefferson Curl
 Movement Type
@@ -315,8 +303,7 @@ Variations
 Alternatives
 : Back Extension, Reverse Hyper Extensions
 
-Opinion
-: With this exercise you must be very careful, but they payof is having a back you can be certain won't snap if you lose your brace during a lift. This exercise also helps with flexibility.
+ With this exercise you must be very careful, but they payof is having a back you can be certain won't snap if you lose your brace during a lift. This exercise also helps with flexibility.
 
 ### Sandbag to Lap {#stl}
 Movement Type
@@ -364,8 +351,28 @@ Alternatives
 Progression
 : Add reps until you master the current weight then increase weight
 
-Opinion
-: This must be the main exercise of the day as it will be dangerous of if you are not giving this your full focus. This exercise is by far the best for full body explosive strength.
+ This must be the main exercise of the day as it will be dangerous of if you are not giving this your full focus. This exercise is by far the best for full body explosive strength.
+
+### Sandbag Row {#sr}
+Movement Type
+: Primary
+
+Targets
+: The Back(like all of it), Pecs, Biceps, Grip
+
+Equipment
+: Sandbag or Big Rock
+
+Variations
+: Hamburger, Hotdog
+
+Alternatives
+:  [Bent Over Row](#bobr), [Inverted Row](#inverted-row)
+
+Progression
+: Add reps until you master the current weight then increase weight
+
+This is good at training being able to pull something heavy off the ground. This works the pecs because you have to squeeze the object as you pull it towards you belly/chest, this is more accentuated if you grab it longways. This movement is good for training [sandbag to chest](#stc) by pulling it to you chest then hinging up with your hips.
 
 ### Farmers Carries
 Movement Type
@@ -386,8 +393,7 @@ Alternatives
 Progression
 : Increase Laps, Increase Weight
 
-Opinion
-: Farmer strength.
+ Farmer strength.
 
 ### Pushup
 Movement type
@@ -440,8 +446,7 @@ Alternatives
 Progression
 : Increase Weight with a vest
 
-Opinion
-: If you can do these you are strong, This is the goal, all the core, mobility, strength exercises are to get the ability to do these. 
+ If you can do these you are strong, This is the goal, all the core, mobility, strength exercises are to get the ability to do these. 
 
 ### Pistol Squat
 Movement type
@@ -469,6 +474,8 @@ Targets
 Equipment
 : Rings, A Low Bar, A Table
 
+This exercise is very good if you can't do pullups yet. It is also good to supper set with pullups as it doesn't hit the muscles the same. If you are using rings you do a continuous drop-set by continually making your posture more upright until you are standing.
+
 ### Pullup
 Movement type
 : Primary
@@ -488,8 +495,7 @@ Alternatives
 Progression
 : Increase Reps, Increase Weight
 
-Opinion
-: Do these all the time, every day. Make sure shoulders are activated and you aren't hanging from your rotator cuff.
+ Do these all the time, every day. Make sure shoulders are activated and you aren't hanging from your rotator cuff.
 
 ### Dip
 Movement type
@@ -504,8 +510,7 @@ Equipment
 Progression
 : Increase Depth, Increase Weight
 
-Opinion
-: Nothing Like it, do it all the time.
+ Nothing Like it, do it all the time.
 
 ### Bench Dip
 Movement type
@@ -523,8 +528,7 @@ Alternatives
 Progression
 : Stick your legs out further, then increase the hight of your heals 
 
-Opinion
-: Can use this to finish off your triceps
+ Can use this to finish off your triceps
 
 ### Pull Apart
 Movement Type
@@ -542,8 +546,7 @@ Alternatives
 Progression
 : Grab closer on the band then increase the band weight
 
-Opinion
-: Doing the variation of these that works the rotator cuff is probably the best way to strengthen them. 
+ Doing the variation of these that works the rotator cuff is probably the best way to strengthen them. 
 
 ## Stretches
 
@@ -564,19 +567,18 @@ Do the stretch that loosens whatever the current exercise is working. This will 
 8. Other things if you have the space.
 9. Maybe one of those electronic pulley/resistance devices.
 
-Then you can get whatever you feel like although, I probably wouldn't have gotten the barbell if I knew how cracked sandbags are at getting you stacked jacked and juicy at the time. Also you can do almost everything with dumbbells that you can with a barbell, the main reason to have a barbell is to stack bonkers amounts of weight on it, do back squats in the squat rack, and justify having 2" weight plates. I am still missing the squat rack, the reason I would have this is for back squats and anchor points for bands and pulleys. Because I am focusing on general fitness and not powerlifting competitions or hypertrophy alone I don't need to do rack pulls or other assisted things that allow much higher loading of weight, if I can't get it up then I can't get it up and then I should practice cleans or use dumbbells for loading each arm higher. 
+It's a hard call with the dumbbells vs barbell as most adjustable dumbbells that can be loaded to 100lbs per arm cost about $800 to $1300. I have ones that go up to 55lbs and now its hard to justify touching them for doing main exercise work, unless I'm doing volume or finishing off with curls or tricep extensions. The main reason to use dumbbells over a barbell though is to weed out imbalances and add a little extra effort each rep as you can normally lift ~15% more with a barbell than you can with the dumbbells. Even so dumbbells come first as there are many ways to disadvantage yourself or increase the weight on the are you are working on such as the [Bulgarian split squat](#bss) or [pistol squats](#pistol-squat), pike/handstand pushup, holding the weight further away from your body, or just doing more reps. Also buying a heavier sandbag and overloading with scoops of sand is much much cheaper than buying a barbell and weight plate set.
 
-Another thing that I don't have on this list is a roman seat, or that weird half moon hyper extension seat thing for doing back extensions and hyper extensions.
+After this list you can get whatever you feel like although, I probably wouldn't have gotten the barbell if at the time I knew how cracked sandbags are at getting you stacked, jacked, and juicy. Also you can do almost everything with dumbbells that you can with a barbell, the main reason to have a barbell is to stack bonkers amounts of weight on it, do back squats in the squat rack, and justify having 2" weight plates. I am still missing the squat rack, the reason I would have this is for back squats and anchor points for bands and pulleys. Because I am focusing on general fitness and not powerlifting competitions or hypertrophy alone I don't need to do rack pulls or other assisted things that allow much higher loading of weight, if I can't get it up then I can't get it up and then I should practice cleans or use dumbbells for loading each arm higher.
 
 ## My Goals
 * 10 chest to bar pullups or 1 +50% bodyweight pullup.
 * 10 as low as you can go dips.
 * 8 min mile run.
 * Handstand in general and would like to do most of the basic calisthenics moves.
-* Deadlift 350.
+* Deadlift 405.
 * 2 min bar hang.
 * Bag to shoulder 200lb.
 * Climb a v5 boulder problem.
 * Be able to carry a 60lb bag for 10 miles without destroying my body.
-
 
